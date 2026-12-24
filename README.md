@@ -1,26 +1,140 @@
 # Christmas Tree Studio
-Interactive 3D tree decorator: landing view, editing studio and presentation view, all in one continuous scene.
 
-## Run
-Node 18+. `npm install`, then `npm run dev` (http://localhost:5173). `npm run build` and `npm run preview` for production.
+**Create. Customize. Celebrate.**
 
-## Code
-- `src/store.js`: Zustand store, undo/redo, local saving, validation of imported and shared designs.
-- `src/scene.jsx`: procedural tree (instanced needle sprigs), decorations, lights, snow, camera, PNG export.
-- `src/main.jsx`: landing, studio and presentation interface. `src/styles.css`: styling.
+Christmas Tree Studio is an interactive 3D Christmas tree customization experience built to bring the festive spirit to life. Users can explore a 3D Christmas tree, personalize it with decorations, experiment with lighting, and create their own festive designs.
+
+The project combines real-time 3D rendering, interactive controls, and a festive visual experience in a modern web application.
+
+## Live Demo
+
+**Live Website:** https://christmas-tree-studio-cts.vercel.app/
 
 ## Features
-Four tree styles; size, snow and brightness controls; nine decoration types with place, select, recolour, rotate, resize, drag and remove; decorations attach to branch points; bloom; automatic saving; warm, cool and multicolour twinkling lights; snowfall toggle; undo/redo (Ctrl/Cmd+Z, Shift to redo); Save; PNG, JSON export/import; share link.
 
-## Limitations
-- The tree and decorations are procedural; no GLB models, so it is stylised-realistic rather than photorealistic.
-- Bulbs bloom but light the scene through two shared lights, not one each.
-- Attachment points follow the branch layout; there is no per-needle collision, so some needles overlap decorations. Dragging snaps between points.
-- Share links encode the design in the URL; nothing is uploaded. Opening one replaces your saved design (Undo restores it until reload).
-- Fewer source files than the suggested structure.
+- **Interactive 3D Christmas Tree** – Explore and rotate the Christmas tree in a 3D environment.
+- **Tree Customization** – Personalize the appearance of your Christmas tree.
+- **Decoration System** – Add, select, move, customize, and remove decorations.
+- **Lighting Controls** – Experiment with different lighting styles and intensity.
+- **Snowfall Animation** – Enjoy a festive environment with animated snowfall.
+- **Camera Controls** – Rotate, zoom, and explore your creation.
+- **Save Your Design** – Save your customized tree locally.
+- **Export Your Creation** – Download your Christmas tree design as an image.
+- **Responsive Interface** – Designed to provide an enjoyable experience across different screen sizes.
 
-## Use your own tree model
-Save it as `public/models/tree.glb` and reload. It needs to be upright (Y up), self-contained and without Draco or KTX2 compression. It replaces the built-in tree and stand, and decorations and bulbs attach to its outer surface. Tree styles then only change its proportions, and the snow slider has no effect. Without the file, the built-in tree is used. Credit the author if the licence asks for it.
+## Tech Stack
 
-## Festive extras
-Synthesized Silent Night (starts after your first click; toggle at the bottom), SVG garland and baubles, and a surprise: drag to spin the tree fast. Click or press Escape to rebuild it.
+| Technology | Purpose |
+|---|---|
+| React | Building the user interface |
+| Vite | Development server and build tool |
+| Three.js | 3D rendering |
+| React Three Fiber | Integrating Three.js with React |
+| Drei | 3D helpers and controls |
+| GSAP | Smooth animations and transitions |
+| Zustand | Application state management |
+| Lucide React | Interface icons |
+| CSS | Styling and responsive layouts |
+| LocalStorage | Local design persistence |
+| Vercel | Deployment and hosting |
+
+## Getting Started
+
+Follow these steps to run the project locally.
+
+### Prerequisites
+
+Make sure you have installed:
+
+- Node.js
+- npm
+- Git
+
+### Installation
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/ShyamAnand007/Christmas-Tree-Studio-CTS-.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd christmas-tree-studio
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
+npm run dev
+```
+
+**5. Open the application**
+
+Visit the local URL displayed in your terminal, usually:
+
+```text
+http://localhost:5173
+```
+
+## Deployment
+
+The project is deployed using **Vercel**.
+
+To deploy your own version:
+
+1. Push the project to a GitHub repository.
+2. Import the repository into Vercel.
+3. Configure the project as a Vite application.
+4. Set the build command to `npm run build`.
+5. Set the output directory to `dist`.
+6. Deploy the project.
+
+Vercel automatically builds and deploys new changes whenever the connected GitHub repository is updated.
+
+## Project Structure
+
+```text
+christmas-tree-studio/
+│
+├── public/
+│   └── models/
+│
+├── src/
+│   ├── components/
+│   ├── scenes/
+│   ├── store/
+│   ├── styles/
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+
+## Future Improvements
+
+- Higher-detail photorealistic 3D tree models.
+- More realistic branch-level decoration placement.
+- Improved drag-and-drop interactions.
+- Enhanced lighting and post-processing effects.
+- Improved design sharing and persistence.
+- Additional tree styles, decorations, and customization options.
+
+## Acknowledgements
+
+Built as a creative web development project exploring interactive 3D experiences, frontend development, and real-time rendering.
+
+---
+
+**Christmas Tree Studio**  
+*Make your own Christmas magic.*
