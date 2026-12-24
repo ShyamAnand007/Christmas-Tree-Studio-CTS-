@@ -1,0 +1,45 @@
+*{box-sizing:border-box}html,body,#root,main{margin:0;height:100%;overflow:hidden}body{background:#07110f;color:#f2ead8;font:13px Jost,system-ui,sans-serif}
+h1,h2,header b{font-family:'Playfair Display',Georgia,serif;font-weight:500}h2{font-size:21px;margin:14px 0 6px}
+button,select,.file{font:inherit;color:inherit;background:#0e1f1a;border:1px solid #bfa46a44;border-radius:2px;padding:8px 11px;cursor:pointer;display:flex;gap:7px;align-items:center;justify-content:center;transition:.25s}
+button:hover,.file:hover{border-color:#cfb172}button:disabled{opacity:.35}button[aria-pressed=true]{background:#2a4637;border-color:#e2c583}.gold{background:#c4a15c;color:#10160f;font-weight:600}
+:focus-visible,.file:focus-within{outline:2px solid #ffe3a0}
+.hero{position:absolute;left:6vw;bottom:10vh;pointer-events:auto}.hero h1{font-size:clamp(42px,5.5vw,84px);line-height:.95;margin:0;max-width:6.5em}.hero p{font-size:16px}.hero button{padding:14px 34px}
+header,aside,footer{position:absolute;background:#08140feb;border:1px solid #bfa46a33}
+header{top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:8px 16px}header b{font-size:22px}nav{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+aside{top:66px;bottom:12px;width:230px;padding:0 14px 14px;overflow:auto;display:flex;flex-direction:column;gap:7px}aside>*{flex-shrink:0}.left{left:12px}.right{right:12px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+label{display:flex;flex-direction:column;gap:4px}.row{flex-direction:row;justify-content:space-between}input{accent-color:#c4a15c}.file{flex-direction:row;position:relative}.file input{position:absolute;inset:0;opacity:0}
+footer{bottom:24px;left:50%;translate:-50% 0;width:min(760px,94vw);text-align:center;padding:4px 14px 16px}
+.note{position:fixed;top:64px;left:50%;translate:-50% 0;background:#f2ead8;color:#10160f;padding:10px 16px;z-index:5;width:max-content;max-width:90vw}.loading{display:grid;place-items:center;height:100%}
+@media(max-width:760px){header b{display:none}header nav{width:100%}aside{top:auto;height:34vh;bottom:6px;width:calc(50% - 9px);padding:0 8px 8px}.left{left:6px}.right{right:6px}.grid{grid-template-columns:1fr}.note{top:110px}}
+.saved{position:fixed;right:16px;bottom:8px;z-index:6;font-size:12px;pointer-events:none;animation:fade 2.4s forwards}@keyframes fade{0%,70%{opacity:.85}100%{opacity:0}}
+.decor{position:fixed;inset:0;pointer-events:none;overflow:hidden}.garland{position:absolute;top:0;width:100%;height:90px}.bulb{filter:drop-shadow(0 0 6px currentColor);animation:twinkle 2.2s ease-in-out infinite}@keyframes twinkle{50%{opacity:.35}}
+.hang{position:absolute;top:-6px;width:56px;transform-origin:50% 0;animation:sway 5s ease-in-out infinite alternate;transition:opacity .8s}.l1{left:4%}.l2{left:12%;top:-50px;animation-delay:-2s}.r1{right:5%;animation-delay:-3s}.r2{right:14%;top:-40px;animation-delay:-1s}@keyframes sway{from{rotate:-5deg}to{rotate:5deg}}
+.decor.edit .hang,.decor.edit .garland{opacity:0}.garland{transition:opacity .8s}
+.sound{position:fixed;left:50%;bottom:8px;translate:-50% 0;z-index:8}.final .sound{top:100px;bottom:auto}
+.surprise{position:fixed;inset:0;z-index:7;flex-direction:column;justify-content:flex-start;padding-top:12vh;border:0;background:radial-gradient(transparent 30%,#06100ccc);overflow:hidden;animation:appear .8s both}.surprise:hover{border:0}@keyframes appear{from{opacity:0}}
+.surprise strong{font:600 clamp(44px,9vw,120px)/1.1 'Playfair Display',Georgia,serif;color:#f6d58a;text-shadow:0 0 30px #d99a2e}.surprise span{display:inline-block;animation:pop .8s cubic-bezier(.2,1.8,.4,1) both}@keyframes pop{from{opacity:0;transform:translateY(40px) scale(.3) rotate(-20deg)}}
+.surprise em{margin-top:auto;margin-bottom:8vh;font-size:15px}.surprise i{position:absolute;top:-40px;animation:fall 5s linear infinite}@keyframes fall{to{translate:0 110vh;rotate:360deg}}
+.hero small{display:block;margin-top:14px;opacity:.75}button:active:not(.surprise){transform:scale(.96)}
+@media(prefers-reduced-motion:reduce){.hang,.bulb,.surprise i,.surprise span{animation:none}.surprise i{display:none}}
+
+body{font-size:14px;letter-spacing:.01em}h2{font-size:18px;border-bottom:1px solid #c4a15c44;padding-bottom:5px}button{border-radius:999px}aside,footer{border-radius:14px}
+.hero h1{font-weight:500;letter-spacing:-.01em;line-height:1.05;text-shadow:0 4px 30px #000}.hero p{font:400 clamp(24px,2.6vw,36px) 'Great Vibes',cursive;color:#f3d9a0;margin:8px 0 18px}.hero button{letter-spacing:.06em}.count{font-weight:300;color:#d9c9a4;margin:0 0 8px}
+.bulb{filter:none}footer input{font:inherit;background:#0e1f1a;color:inherit;border:1px solid #bfa46a66;border-radius:999px;padding:8px 14px;margin:0 0 10px;width:min(360px,100%)}
+.surprise{animation:flash 1.6s both;background:radial-gradient(circle at 50% 30%,#7a4a1055,#030806e6 75%)}@keyframes flash{0%{background-color:#fff3d0}100%{background-color:transparent}}
+.surprise canvas,.rays{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.rays{inset:-60% -30% auto;width:160%;height:180%;background:repeating-conic-gradient(#ffd8761c 0 5deg,transparent 5deg 15deg);-webkit-mask:radial-gradient(#000,transparent 60%);mask:radial-gradient(#000,transparent 60%);animation:turn 40s linear infinite}@keyframes turn{to{rotate:360deg}}
+.surprise strong{position:relative;font:400 clamp(64px,13vw,180px)/1.2 'Great Vibes',cursive;text-shadow:none;filter:drop-shadow(0 0 22px #e0a030)}.surprise span{background:linear-gradient(#fffbe8,#f6cf6c 45%,#b97f1f 70%,#ffe9a8);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .02em}
+.surprise small{position:relative;font:300 clamp(16px,2vw,24px) 'Playfair Display',serif;color:#fdf0cf;letter-spacing:.08em;animation:appear 1s 1.8s both}.surprise em{position:relative}
+@media(prefers-reduced-motion:reduce){.rays,.surprise{animation:none}.surprise canvas{display:none}}
+
+.surprise{justify-content:center;padding:0 16px;background:radial-gradient(ellipse at 50% 48%,#04100be0 0,#04100b99 35%,#02070acc 100%)}
+.greet{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:2px}
+.greet small{animation-delay:.3s;font:400 clamp(17px,2.2vw,28px) 'Playfair Display',serif;letter-spacing:.14em;color:#f4e6c4}
+.surprise .greet strong{display:flex;flex-direction:column;align-items:center;font-size:clamp(72px,13vw,168px);line-height:1;filter:drop-shadow(0 4px 2px #0009) drop-shadow(0 0 28px #c9861f99)}
+.surprise .greet span{padding:.04em .2em .12em;animation:rise 1.4s cubic-bezier(.2,.8,.2,1) .5s both,shine 5s linear 2s infinite;background:linear-gradient(100deg,#c8933a 0,#f3cf7a 30%,#fffdf0 45%,#f3cf7a 60%,#c8933a 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text}
+.surprise .greet span+span{margin-top:-.2em;animation-delay:.9s,2.4s}@keyframes rise{from{opacity:0;transform:translateY(30px) scale(.92)}}@keyframes shine{to{background-position:-250% 0}}
+.greet hr{width:min(340px,60vw);height:1px;border:0;margin:18px 0;background:linear-gradient(90deg,transparent,#e8c673,transparent);position:relative;overflow:visible;animation:appear 1s 1.5s both}.greet hr::after{content:'';position:absolute;left:50%;top:-5px;width:11px;height:11px;margin-left:-5px;rotate:45deg;background:#f3d58c;box-shadow:0 0 16px #ffcf66}
+.greet p{font:300 clamp(15px,1.7vw,21px) Jost,sans-serif;color:#efe6d2;letter-spacing:.05em;margin:0;animation:appear 1s 1.8s both}
+.surprise em{position:absolute;bottom:64px;margin:0;font-style:normal;font-size:13px;opacity:.75}.surprise i{opacity:.45}
+main:has(.surprise) .ui,main:has(.surprise) .hang{opacity:0}.ui,.hang{transition:opacity .6s}
+@media(prefers-reduced-motion:reduce){.surprise .greet span{animation:none}}
+.surprise,.surprise:focus-visible{border-radius:0;outline:0}
